@@ -1,0 +1,14 @@
+{
+  "name": "travely-nosql",
+  "version": "1.0.0",
+  "description": "Implementación NoSQL de la agencia de viajes digital Travely - MongoDB",
+  "scripts": {
+    "setup": "mongosh --file database/setup/00-init-database.js && mongosh --file database/seed-data/seed-all.js && mongosh --file database/indexes/create-indexes.js",
+    "seed": "mongosh --file database/seed-data/seed-all.js",
+    "indexes": "mongosh --file database/indexes/create-indexes.js",
+    "reset": "mongosh --file database/setup/00-init-database.js"
+  },
+  "keywords": ["mongodb", "nosql", "travely", "viajes"],
+  "author": "Travely - Proyecto Académico",
+  "license": "MIT"
+}

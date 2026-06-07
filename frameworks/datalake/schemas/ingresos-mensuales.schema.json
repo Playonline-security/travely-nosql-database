@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ingresos_mensuales",
+  "description": "Esquema capa Gold - Ingresos agregados por mes",
+  "type": "object",
+  "properties": {
+    "anio": { "type": "integer", "description": "Año del periodo" },
+    "mes": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "ingresos_totales_cop": { "type": "number" },
+    "cantidad_reservas": { "type": "integer" },
+    "ticket_promedio_cop": { "type": "number" },
+    "destino_top": { "type": "string" },
+    "generado_en": { "type": "string", "format": "date-time" }
+  },
+  "required": ["anio", "mes", "ingresos_totales_cop", "cantidad_reservas"]
+}
